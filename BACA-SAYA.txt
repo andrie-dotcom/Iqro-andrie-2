@@ -1,0 +1,15 @@
+ANDRIE CREATE - Buku Iqro Tajwid Warna (PWA)
+
+Isi folder: index.html, manifest.webmanifest, sw.js, icons/
+
+Cara memakai:
+1. Unggah SEMUA isi folder ke hosting HTTPS (Netlify Drop: app.netlify.com/drop,
+   Vercel, GitHub Pages, atau Cloudflare Pages). Tidak bisa dipasang dari file://.
+2. Buka alamatnya di Chrome (Android): menu titik tiga > Instal aplikasi.
+   iPhone (Safari): Bagikan > Tambah ke Layar Utama.
+3. Buka sekali saat online sampai halaman termuat penuh. Setelah itu bisa offline.
+   Font Arab tersimpan setelah dimuat sekali dengan internet; pilih tiap font
+   sekali saat online agar semuanya tersimpan.
+
+Uji di komputer: python3 -m http.server 8000 lalu buka http://localhost:8000
+Saat mengubah isi, naikkan nama cache di sw.js (v1 -> v2).
